@@ -1,0 +1,25 @@
+# Environment files
+.env
+.env.*
+!.env.example
+!.env.docker.example
+!.env.production.example
+
+# Dependencies & build outputs
+/backend/task-manager-api/vendor/
+/backend/task-manager-api/node_modules/
+/backend/task-manager-api/public/hot
+/backend/task-manager-api/public/storage
+/backend/task-manager-api/storage/*.key
+/backend/task-manager-api/storage/logs/*.log
+/backend/task-manager-api/database/*.sqlite
+/frontend/node_modules/
+/frontend/dist/
+/services/express-tasks/node_modules/
+/infra/aws/terraform/.terraform/
+/infra/aws/terraform/*.tfstate*
+/infra/aws/terraform/terraform.tfvars
+
+# OS / IDE
+.DS_Store
+Thumbs.db
