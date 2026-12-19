@@ -550,17 +550,6 @@ textarea:focus {
   font-size: 13px;
 }
 
-.demo-credentials {
-  margin-top: 18px;
-  padding: 12px;
-  border-radius: 8px;
-  background: var(--surface-muted);
-  font-size: 12px;
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
-}
-
 .analytics-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));

@@ -97,7 +97,8 @@ export function AuthProvider({ children }) {
 
   const register = async (payload) => {
     const data = await registerUser(payload)
-    return persistSession(data)
+    clearSession('Account created successfully. Please sign in.')
+    return data
   }
 
   const refreshSession = async () => {

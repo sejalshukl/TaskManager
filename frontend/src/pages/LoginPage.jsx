@@ -9,7 +9,7 @@ export function LoginPage() {
   const location = useLocation()
   const redirectTo = location.state?.from?.pathname || '/'
 
-  const [email, setEmail] = useState('')
+  const [email, setEmail] = useState(() => location.state?.registeredEmail || '')
   const [password, setPassword] = useState('')
   const [submitting, setSubmitting] = useState(false)
   const [errorMessage, setErrorMessage] = useState('')
@@ -80,12 +80,6 @@ export function LoginPage() {
 
         <div className="auth-footer">
           <span>Don&apos;t have an account?</span> <Link to="/register">Create one</Link>
-        </div>
-
-        <div className="demo-credentials">
-          <strong>Seeded accounts (password: <code>password</code>)</strong>
-          <span>Admin: <code>admin@taskmanager.local</code></span>
-          <span>User: <code>user@taskmanager.local</code></span>
         </div>
       </div>
     </div>

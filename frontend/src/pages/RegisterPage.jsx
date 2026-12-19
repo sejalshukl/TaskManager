@@ -24,12 +24,13 @@ export function RegisterPage() {
     setFieldErrors({})
 
     try {
+      const cleanEmail = form.email.trim()
       await register({
         ...form,
         name: form.name.trim(),
-        email: form.email.trim(),
+        email: cleanEmail,
       })
-      navigate('/', { replace: true })
+      navigate('/login', { replace: true, state: { registeredEmail: cleanEmail } })
     } catch (error) {
       const parsed = extractApiError(error)
       setErrorMessage(parsed.message)
